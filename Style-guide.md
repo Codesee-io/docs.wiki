@@ -5,7 +5,7 @@
 ### Formatting
 
 * Use sentence case for titles, headlines, and headings.
-* Use bold to refer to UI elements. For example: "Select *Apply* to save your changes".
+* Use bold to refer to UI elements. For example: "Select **Apply** to save your changes".
 * Match UI text exactly (spelling, case, and so on)
 
 ### Common terms
