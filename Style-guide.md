@@ -40,6 +40,7 @@ The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-
   * i.e. - in other words
   * etc. - and so on
 * At the moment we tend to talk about the user as "you", for example: "You can change your settings by clicking . . .". Be consistent in this.
+* Don't say simply. Or easily. Quite a lot of the time, readers will be in your docs because they're not finding it easy, or simple. Try not to annoy them further.
 
 ### Inclusive language
 
