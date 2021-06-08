@@ -1,5 +1,7 @@
 ## Quickstart
 
+We use American English.
+
 ### Voice and tone
 
 ### Formatting
@@ -21,6 +23,12 @@ The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-
 * "Help" can be used for troubleshooting advice. For example: https://docs.codesee.io/en/latest/local/upgrade-local-version/
 * "Warning" should only be used if there's a real chance of a user messing something up badly with a mistake / if lots of users are falling foul of a gotcha with the product.
 * Try to reserve "Danger" for things that are irreversible and destructive. We want people to really pay attention to this one, so it should not appear often.
+
+### Writing best practices
+
+* Avoid passive voice. This reduces complexity and makes the docs more accessible.
+* Try to use the present tense wherever possible. This reduces complexity and makes the docs more accessible.
+* At the moment we tend to talk about the user as "you", for example: "You can change your settings by clicking . . .". Be consistent in this.
 
 ### Common terms
 
