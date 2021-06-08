@@ -2,6 +2,12 @@
 
 We use American English.
 
+* [Voice and tone](#voice-and-tone)
+* [Formatting](#formatting)
+* [Using note, tip, alert, and so on](#using-note-tip-alert-and-so-on)
+* [Writing best practices](#writing-best-practices)
+* [Common terms](#common-terms)
+
 ### Voice and tone
 
 ### Formatting
@@ -13,7 +19,7 @@ We use American English.
 * Match UI text exactly (spelling, case, and so on)
 * Match brand names exactly. Thus "webpack" is always lowercase, while "Docker Compose" is always capitalized. In particular, note "JavaScript".
 
-### Using note, tip, alert etc.
+### Using note, tip, alert, and so on
 
 Try not to overuse these, as they lose their impact.
 
