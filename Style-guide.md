@@ -12,7 +12,7 @@
 
 ### Using note, tip, alert etc.
 
-Try not to overuse these, as they lose their impace.
+Try not to overuse these, as they lose their impact.
 
 The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) of nicely formatted notes, tips, and so on.
 
