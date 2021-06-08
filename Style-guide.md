@@ -28,6 +28,10 @@ The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-
 
 * Avoid passive voice. This reduces complexity and makes the docs more accessible.
 * Try to use the present tense wherever possible. This reduces complexity and makes the docs more accessible.
+* Avoid Latinate expressions such as e.g., etc. These can be a barrier for people with English as a second language. Some good alternatives are:
+  * e.g. - for example
+  * i.e. - in other words
+  * etc. - and so on
 * At the moment we tend to talk about the user as "you", for example: "You can change your settings by clicking . . .". Be consistent in this.
 
 ### Common terms
