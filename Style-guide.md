@@ -6,6 +6,7 @@ We use American English.
 * [Formatting](#formatting)
 * [Using note, tip, alert, and so on](#using-note-tip-alert-and-so-on)
 * [Writing best practices](#writing-best-practices)
+* [Inclusive language](#inclusive-language)
 * [Common terms](#common-terms)
 
 ### Voice and tone
@@ -39,6 +40,14 @@ The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-
   * i.e. - in other words
   * etc. - and so on
 * At the moment we tend to talk about the user as "you", for example: "You can change your settings by clicking . . .". Be consistent in this.
+
+### Inclusive language
+
+* Make sure your language is gender neutral
+* Don't use words or symbols that are used as slurs or have extremist connotations (for example, the ok emoji is a common pitfall - it's an innocent sign that has been co-opted by the far right)
+* Watch out for potentially ableist terms (for example, replace "insanely powerful" with "exceptionally/incredibly powerful")
+* Avoid terms like blacklist/whitelist and master/slave (blocklist/allowlist and controller/agent are possible alternatives)
+
 
 ### Common terms
 
