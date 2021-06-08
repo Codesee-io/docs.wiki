@@ -10,6 +10,17 @@
 * Match UI text exactly (spelling, case, and so on)
 * Match brand names exactly. Thus "webpack" is always lowercase, while "Docker Compose" is always capitalized. In particular, note "JavaScript".
 
+### Using note, tip, alert etc.
+
+Try not to overuse these, as they lose their impace.
+
+The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) of nicely formatted notes, tips, and so on.
+
+* "Note" is the correct choice for most things.
+* "Help" can be used for troubleshooting advice. For example: https://docs.codesee.io/en/latest/local/upgrade-local-version/
+* "Warning" should only be used if there's a real chance of a user messing something up badly with a mistake / if lots of users are falling foul of a gotcha with the product.
+* Try to reserve "Danger" for things that are irreversible and destructive. We want people to really pay attention to this one, so it should not appear often.
+
 ### Common terms
 
 * CodeSee
