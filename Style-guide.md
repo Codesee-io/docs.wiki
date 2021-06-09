@@ -53,6 +53,10 @@ The Material theme offers a [good selection](https://squidfunk.github.io/mkdocs-
 ### Common terms
 
 * CodeSee
+* Data Flow
+* Stories (capitalized, for example "View your Stories")
+* CodeSee Local
+* CodeSee Hosted
 * Frontend (not front end or front-end)
 * Backend
 * Runtime
